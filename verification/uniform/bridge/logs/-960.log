@@ -1,0 +1,11 @@
+endpoint inverse, correction uncertainty 2.7108800750923923 1.4119263493706044e-06
+defect at pole [1.480 +/- 4.11e-4] [-0.096 +/- 3.98e-4]
+null diagonal, cross [0.00109 +/- 5.80e-6] [+/- 1.91e-7]
+null envelope [(1.00002, 0.00645), (2.24948, 0.009604), (3.49214, 0.013328), (4.70569, 0.017075), (5.87681, 0.020729)]
+last fixed rounding [+/- 3.45]
+last fixed rounding [+/- 3.45]
+delta 0.0009419289009452399 0.0009412747473324485 0.0009407819805189065 0.0009404058338816023
+mass vector [13, 30, 48, 68, 84, 100, 120, 136, 154, 172, 190, 208, 224, 244, 260, 278, 294, 314, 330, 348, 366]
+first paired squared width 0.005860957643147129 0.014455641392981205
+largest relative distance from box center 0.9808360781768659
+PASS: latitude self-map.

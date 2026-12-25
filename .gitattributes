@@ -1,0 +1,10 @@
+# Keep the files covered by both checksum lists byte-for-byte identical on checkout.
+verification/** -text
+paper/** -text
+*.pdf binary
+*.zip binary
+*.md text eol=lf
+verification/README.md -text !eol
+/SHA256SUMS text eol=lf
+/.gitattributes text eol=lf
+/.gitignore text eol=lf
